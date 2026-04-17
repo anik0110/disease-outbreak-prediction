@@ -1,0 +1,251 @@
+State,District,Disease,Predicted_Cases_Week1,Predicted_Cases_Week2,Predicted_Cases_Week3,Predicted_Total
+Kerala,"Acute Thrissur, Alappuzha, Alathur, Ambalappuzha, Bagalkote",Fever,101.3,108.2,99.1,308.6
+Gujarat,"Anand City, Banaskantha, Borio, Botad, Chhotaudepur",Other,56.3,76.5,85.1,217.9
+Jharkhand,"Amravati, Bano, Barhait, Bhandra, Boram",Malaria,48.2,72.6,93.2,214.0
+West Bengal,"Amta, Arambagh, Bankura, Cooch Behar, Diamond Harbour",Other,43.8,57.9,77.0,178.7
+Uttar Pradesh,"Ambedkar Nagar, Auraiya, Azamgarh, BRL, Bhadohi",Dengue,23.1,29.5,28.4,81.0
+Odisha,"Ambabhona, Andipatti, Angul, Balasore, Bargarh",Other,27.6,24.8,24.9,77.30000000000001
+Madhya Pradesh,"Aron, Badgaon Dhasan, Barwani, Chitrangi, Guna",Measles,18.2,22.2,22.2,62.599999999999994
+Tamil Nadu,"Acute Chandauli, Alangulam, Andhanallur, Coimbatore, Coimbatore South",Diarrheal Disease,14.3,21.8,23.6,59.7
+Karnataka,"Alappuzha, Aluva, Ballari, Bengaluru Urban, CKR",Fever,14.5,20.6,21.3,56.400000000000006
+Kerala,"Alathur, CNR, Chittur, Deogarh, Disease Meenachil",Diarrheal Disease,19.1,16.1,16.4,51.6
+Kerala,"Adoor, Bardhaman, Chavakkad, Chittur, Ernakulam",Mumps,11.0,17.4,21.4,49.8
+Gujarat,"Ahmadabad, Ahmedabad, Anand, Bagalakote, Bagalkote",Diarrheal Disease,11.3,12.7,13.3,37.3
+Uttar Pradesh,"Bijnor, Hardoi, Jaunpur, Sawayajpur",Scrub Typhus,8.6,12.0,12.2,32.8
+Kerala,"Agar Malwa, Aurangabad, Bellary, Bhopal, Chalakkudy",Hepatitis A,12.2,7.4,12.7,32.3
+Bihar,"Aurangabad, Bodh Gaya, Borio, Champaran, Chehra Kalan",Measles,11.1,8.8,8.5,28.4
+Maharashtra,"Ahmednagar, Amravati, Assam Encephalitic, Assam Nagaon, Assam Udalguri",Fever,6.2,7.8,8.7,22.7
+Uttar Pradesh,"Bahraich, Ballia, Basti, Bhadohi, Chakia",Other,5.8,7.4,7.8,21.0
+Arunachal Pradesh,"Daman, Longding, Pangchao, Papumpare, Ziro Hq",Measles,3.3,3.7,3.6,10.6
+Andhra Pradesh,"Adoni, Anantapur, Bheemunipatnam, Gudem Kotha, Mantralayam",Other,0.0,5.2,5.3,10.5
+Gujarat,"Balasinor, Baramulla, Dhrangadhra, Faridkot, Kapadvanj",Hepatitis A,0.4,2.8,3.0,6.199999999999999
+Kerala,"Alappuzha, Alathur, Aluva, CNR, Chalakkudy",Other,1.6,1.8,1.8,5.2
+Karnataka,"Arsikere, BDR, Belagavi, Chitradurga, DKK",Other,0.0,2.1,2.1,4.2
+Haryana,"Jagadhri, Panchkula, Panipat, Sohna, Yamuna Nagar",Cholera,0.0,2.1,2.1,4.2
+Kerala,"Alappuzha, Alathur, Aluva, Angul, Barwani",Chickenpox,0.0,2.1,2.1,4.2
+Assam,"Baksa, Barpeta, Chabua, Darrang, Dhemaji",Other,0.0,1.8,1.8,3.6
+Odisha,"Alwar, Attabira, Bathinda, Bhadrak, Bhadrak Rural",Measles,0.0,1.8,1.8,3.6
+Assam,"Baksa, Balod, Barkhetri, Barpeta, Bhavnagar",Diarrheal Disease,0.0,1.6,1.6,3.2
+Chhattisgarh,"Abhanpur, Kunkuri, Mendarda, Raipur, Surat",Typhoid,0.0,1.3,1.3,2.6
+Tamil Nadu,"Alangulam, Alathur, Ariyallur, Ariyalur, Bhavani",Chickenpox,0.0,0.1,2.1,2.2
+Uttar Pradesh,"Fatehpur Leptospirosis, Kaushambi, Tindivanam",Leptospirosis,0.0,1.1,1.1,2.2
+Odisha,"Balangir, Deogarh, Ganjam, Hatibari, Jajpur",Chickenpox,0.0,0.8,0.8,1.6
+Jammu and Kashmir,"Anantnag, Badgam, Bandipora, Baramulla, Boniyar",Hepatitis A,0.0,0.8,0.8,1.6
+Madhya Pradesh,"Burhanpur, Daloda, Garoth, Guna, Indore Chikungunya",Chikungunya,0.4,0.2,0.8,1.4000000000000001
+Maharashtra,"Ahmednagar Chikungunya, Akola, Bargarh, Bathinda, Bhamragad",Malaria,0.0,0.6,0.6,1.2
+Jharkhand,"Bagodar, Baliapur, Ballari, Barwadih, Bokaro",Chickenpox,0.0,0.6,0.6,1.2
+Tamil Nadu,"Anaicut, Arangal, Auraiya, Barabanki, Coimbatore",Other,0.0,0.6,0.6,1.2
+Nagaland,"DMR, KIP, Tizit",Dengue,0.0,0.6,0.6,1.2
+Tamil Nadu,"Ambur, Anaimalai, Ariyalur, Karambakudi, Moth",Mumps,0.0,0.6,0.6,1.2
+Tamil Nadu,"Alangulam, Cheranmahadevi, Dadra And, Dehradun, Denkanikottai",Hepatitis A,0.0,0.6,0.6,1.2
+Madhya Pradesh,"ASH, Bhind, Bhopal, Biaora, Budar",Cholera,0.0,0.6,0.6,1.2
+Madhya Pradesh,"Eastern West, Isagarh, Khargone, Mandsaur, Morena",Fever with Rash,0.0,0.3,0.3,0.6
+Jharkhand,"Barwadih, Chatra, Dakshina Kannada, ESI, East Khasi",Fever,0.0,0.1,0.1,0.2
+Bihar,"Bettiah, Dhanarua, Jahanabad, Jamaui, Janjgir",Other,0.1,0.0,0.1,0.2
+Assam,"Bongaigaon, Cachar, Chandigarh, Chirang, Davangere",Japanese Encephalitis,0.0,0.0,0.0,0.0
+Assam,"Ballari, Bongaigaon Leptospirosis, Dakshina Kannada, Darrang, Gadchiroli",Leptospirosis,0.0,0.0,0.0,0.0
+Assam,"Acute Nagaon, Bongaigaon, Goalpara, Kamrup, Moran",Food Poisoning,0.0,0.0,0.0,0.0
+Assam,"Buxar, Chakai, Dhemaji, Dibrugarh East, Gopalganj",Fever with Rash,0.0,0.0,0.0,0.0
+Assam,"Balijana, Barkhetri, Bokakhat, Bongaigaon, Chariduar",Fever,0.0,0.0,0.0,0.0
+Assam,"Alwar, Cachar, Chapra, Dima Hasao, Golaghat",Rabies,0.0,0.0,0.0,0.0
+Assam,"Algapur, Baksa, Barpeta, Katlichara, Kokrajhar",Malaria,0.0,0.0,0.0,0.0
+Bihar,"Bhavnagar, Bhojpur, Buxar, Hajipur, Jahanabad Chicken",Chickenpox,0.0,0.0,0.0,0.0
+Assam,"JRT, Kamrup, Karimganj",Typhoid,0.0,0.0,0.0,0.0
+Assam,"Bokakhat, Doom Dooma, Goalpara, Karnal, Sapekhati",Hepatitis A,0.0,0.0,0.0,0.0
+Arunachal Pradesh,"Dhemaji, Papum Pare",Rabies,0.0,0.0,0.0,0.0
+Arunachal Pradesh,"Eluru, Lumla District, Sagalee",Fever,0.0,0.0,0.0,0.0
+Arunachal Pradesh,"Kra Daadi, LOH, Pakke Kessang, Public Health, Roing",Diarrheal Disease,0.0,0.0,0.0,0.0
+Arunachal Pradesh,"Dalgaon, Kamalpur, Kamle Scrub, Leparada Scrub, Pradesh Pare",Scrub Typhus,0.0,0.0,0.0,0.0
+Andhra Pradesh,"Anantapur, Ananthapur, Arunachal, Cachar, Kanaganapalle",Fever,0.0,0.0,0.0,0.0
+Gujarat,"Bhavnagar, Navsari, Panchkula, Panipat, Surat",Food Poisoning,0.0,0.0,0.0,0.0
+Gujarat,"Amreli, Anand, Badgam, Bhavnagar, Bhavnagar Crimean",Fever,0.0,0.0,0.0,0.0
+Gujarat,"Anand, BAN, Bhavnagar, Danta, Dhoraji",Cholera,0.0,0.0,0.0,0.0
+Gujarat,"Ernakulam, Jamnagar, Kodinar, Sabarkantha, Talala",Dengue,0.0,0.0,0.0,0.0
+Daman and Diu,"DMN, Diu",Fever,0.0,0.0,0.0,0.0
+Daman and Diu,Dadra,Diarrheal Disease,0.0,0.0,0.0,0.0
+Chhattisgarh,"Arjunda, Bilaspur, Chirmiri, Kaithal, Korea",Hepatitis A,0.0,0.0,0.0,0.0
+Chhattisgarh,"Baloda Bazar, Balodabazar, Bilaspur, Malappuram, Nawagarh",Other,0.0,0.0,0.0,0.0
+Chhattisgarh,"Abhanpur, Akaltara, Amreli, BAL, Balod",Diarrheal Disease,0.0,0.0,0.0,0.0
+Chhattisgarh,"Balod, Baramulla, Bilaspur, Janjgir Champa, Junagadh",Fever,0.0,0.0,0.0,0.0
+Chhattisgarh,"Balod, Bilaspur, JAN",Food Poisoning,0.0,0.0,0.0,0.0
+Chhattisgarh,"Chatra, East Singhbhum, Kreeri, Mahasamund, Raigarh",Fever with Rash,0.0,0.0,0.0,0.0
+Haryana,"Chhachhrauli, Jagadhri, Jhajjar, Kaithal, Kurukshetra",Hepatitis A,0.0,0.0,0.0,0.0
+Haryana,"Baramulla, Faridabad, Jhajjar, Nuh, Panchkula",Chickenpox,0.0,0.0,0.0,0.0
+Gujarat,"Banaskantha, Bhavnagar, Dediapada, Junagadh, Kalyanpur",Measles,0.0,0.0,0.0,0.0
+Gujarat,"Karnal, Khambhat, Patan",Hepatitis E,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Baramulla, Chatra, Ernakulam, Hiranagar, Jammu",Dengue,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Chandil, Chikungunya, Jammu, Kathua Chikungunya",Chikungunya,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Bandipora, Bansjor, Baramulla, Barbugh, Bipora",Chickenpox,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Bandipora, Kokernag, Kupwara, Mohanpur, Pulwama",Diarrheal Disease,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Anantnag, Baramulla, Baramulla Jaundice, Deoghar District, Dumka",Mumps,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Jammu, Kupwara, Kupwara Jaundice, Langate, Poisoning Arnia",Other,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Doda, Kathua, Kulgam Respiratory, Kupwara Diarrhoeal, Pulwama",Fever,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Gumla, Kupwara, Udhampur",Influenza,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Bengabad, Doda, Ganderbal, Kathua, Lalpora",Typhoid,0.0,0.0,0.0,0.0
+Haryana,"Chikkaballapura, Davangere, Faridabad, Jammu, Koppal",Measles,0.0,0.0,0.0,0.0
+Himachal Pradesh,"Bangalore Rural, Pradesh Solan, Una",Dengue,0.0,0.0,0.0,0.0
+Himachal Pradesh,"Balh, Bilaspur, Hamirpur, Kangra, Mandi",Diarrheal Disease,0.0,0.0,0.0,0.0
+Himachal Pradesh,"Kotkhai, Sarkaghat, Sulah",Hepatitis A,0.0,0.0,0.0,0.0
+Haryana,"East Singhbhum, Giridih, Godda, Singbhum, Sonipat",Diarrheal Disease,0.0,0.0,0.0,0.0
+Haryana,"Mewat, Palwal, Palwal Diphtheria, Panipat Diphtheria",Diphtheria,0.0,0.0,0.0,0.0
+Haryana,"Akola, Chakulia, Latehar, Nuh, Panipat",Fever,0.0,0.0,0.0,0.0
+Jharkhand,"Chikkamagaluru, Dhanbad, Jarmundi",Hepatitis A,0.0,0.0,0.0,0.0
+Jharkhand,"Kollam, Uttar, WSI, West Singhbhum",Food Poisoning,0.0,0.0,0.0,0.0
+Jharkhand,"Chakulia, Chikkamagaluru, Giddhour, Jalaun, Jamtara Chikenpox",Fever with Rash,0.0,0.0,0.0,0.0
+Jharkhand,"Alappuzha, Bagalkot, Baghmara, Ballari, Barharwa",Diarrheal Disease,0.0,0.0,0.0,0.0
+Jharkhand,"Ballari, Chaibasa, Kuttanad, Patamda",Cholera,0.0,0.0,0.0,0.0
+Jharkhand,"Ahmednagar, Assam Udalguri, Beed, Belagavi, Chintamani",Dengue,0.0,0.0,0.0,0.0
+Jammu and Kashmir,"Akhnoor, Bhalwal, Udhampur",Rabies,0.0,0.0,0.0,0.0
+Jharkhand,"Bagalkote, Bihar Rohtas, Byadgi, Deoghar, East Jaintia",Measles,0.0,0.0,0.0,0.0
+Karnataka,"BEG, Bagalakote, Beed, Challakere, Chikodi",Cholera,0.0,0.0,0.0,0.0
+Karnataka,"Ahmednagar, Akola, Alappuzha, Aurangabad, Ballari",Dengue,0.0,0.0,0.0,0.0
+Bihar,"Banka, Basantpur, Bharuch, Bilaspur, Depalpur",Dengue,0.0,0.0,0.0,0.0
+Bihar,"Amarpur, Aurangabad, Balod, Begusarai, Chhatapur",Diarrheal Disease,0.0,0.0,0.0,0.0
+Bihar,"Desri, Fatwah, Paschim Champaran",Fever with Rash,0.0,0.0,0.0,0.0
+Assam,"Banaskantha, Chandrapur, DAR, Dhemaji, Dibrugarh",Scrub Typhus,0.0,0.0,0.0,0.0
+Assam,"Barpeta, Dibrugarh West, Dotma, Karimganj, Katlichara",Measles,0.0,0.0,0.0,0.0
+Assam,"Charaideo, Dhemaji, Dibrugarh, Gaya, Lakhimpur Mushroom",Mushroom Poisoning,0.0,0.0,0.0,0.0
+Chhattisgarh,"Akaltara, Baikunthpur, Bemetara, Bilaspur, Chandigarh Chandigarh",Cholera,0.0,0.0,0.0,0.0
+Chhattisgarh,"Balod, Baloda Bazar, Bijapur, Bilaspur, Dhamtari",Chickenpox,0.0,0.0,0.0,0.0
+Bihar,"Buxar Diarrhoeal, Islamnagar Aliganj, Jahanabad Kala, Muzaffarpur, Muzaffarpur Encephalitic",Fever,0.0,0.0,0.0,0.0
+Chhattisgarh,"Balod, Bastar, Raigarh, Solan",Dengue,0.0,0.0,0.0,0.0
+Assam,"Bongaigaon, Chandigarh, Chirang, Dhemaji, Goalpara",Acute Encephalitis Syndrome,0.0,0.0,0.0,0.0
+Assam,"Balijana, Barnagar, Bhavnagar, Biswanath, DAR",Chickenpox,0.0,0.0,0.0,0.0
+Assam,"Dhemaji, Dhirenpara, Golaghat",Chikungunya,0.0,0.0,0.0,0.0
+Arunachal Pradesh,"Changlang Hq, Chownkham Pradesh, Deomali",Typhoid,0.0,0.0,0.0,0.0
+Assam,"Barpeta, Cachar, Dhubri, Dibrugarh, Lakhimpur",Cholera,0.0,0.0,0.0,0.0
+Assam,"Doboka, Godda, Karbi Anglong, Lakhimpur, Sapekhati",Dengue,0.0,0.0,0.0,0.0
+Andhra Pradesh,"Ananthapur, Bordumsa, Buttayagudem, Dhemaji, Eluru",Diarrheal Disease,0.0,0.0,0.0,0.0
+Andhra Pradesh,"Nagaon, Nandyal, Palasamudram, Palnadu, Sri Sathya",Food Poisoning,0.0,0.0,0.0,0.0
+Arunachal Pradesh,"Anjaw, Tengakhat, Tumakuru",Chickenpox,0.0,0.0,0.0,0.0
+Arunachal Pradesh,"Aalo, Chownkham, Diyum",Dengue,0.0,0.0,0.0,0.0
+Andhra Pradesh,"Anjaw Unknown, Bijni, Janjgir",Fever with Rash,0.0,0.0,0.0,0.0
+Andhra Pradesh,"Atmakur, CDP, Kakinada, Muddanur, Narasaraopet",Dengue,0.0,0.0,0.0,0.0
+Kerala,"Bengaluru, Palakkad, Pathanamthitta, Thrissur Adeno",Influenza,0.0,0.0,0.0,0.0
+Kerala,"CNR, Malappuram, Punalur, Thrissur",Hepatitis,0.0,0.0,0.0,0.0
+Kerala,"Alappuzha, Angul, Basti, Beed, Dewas",Food Poisoning,0.0,0.0,0.0,0.0
+Kerala,"Alappuzha, Brucellosis, Fatehpur, Kanayannur, Kannur",Fever with Rash,0.0,0.0,0.0,0.0
+Kerala,"Aluva, Ariyalur, Ashoknagar, Auragabad, Chalakkudy",Dengue,0.0,0.0,0.0,0.0
+Karnataka,"Ballari, Chikkaballapura, Davanagere, Dharwad, Gonda",Rabies,0.0,0.0,0.0,0.0
+Kerala,"Chikungunya, Trivandrum Chikungunya",Chikungunya,0.0,0.0,0.0,0.0
+Kerala,"Akola, Ernakulam, Kondotty, Palakkad, Pattambi",Cholera,0.0,0.0,0.0,0.0
+Karnataka,"Aluppuzha, Bengaluru North, Chitradurga Chikungunya, Dakshin Kannad, Dakshina Kannada",Leptospirosis,0.0,0.0,0.0,0.0
+Karnataka,"Jalgaon, Kolar",Malaria,0.0,0.0,0.0,0.0
+Karnataka,"Bagalkot, Chikkaballapura, Dharwad, Gadag, Kalaburagi",Measles,0.0,0.0,0.0,0.0
+Karnataka,"Hassan, Kolar Diphtheria, Koppal, Mysuru Diphtheria, Shivamogga Diphtheria",Diphtheria,0.0,0.0,0.0,0.0
+Karnataka,"Dakshina Kannada, Gadag, Jail Alappuzha, Kannur, Latur",Fever with Rash,0.0,0.0,0.0,0.0
+Karnataka,"Acute Chamarajanagara, Bagalkote, Ballari, Chikodi, Davangere",Food Poisoning,0.0,0.0,0.0,0.0
+Karnataka,"Chikkamagaluru, Hassan, Kolar, Koppal, Vaikom",Hepatitis A,0.0,0.0,0.0,0.0
+Karnataka,"Encephalitis, Ernakulam, Gadag, Kannur, Yadgiri",Japanese Encephalitis,0.0,0.0,0.0,0.0
+Jharkhand,"Chatra Sadar, Chikkaballapura, Davanagere, Hazaribag, Hazaribagh",Other,0.0,0.0,0.0,0.0
+Karnataka,"Alappuzha, Bagalkot Chikungunya, Bagalkote Chikungunya, Bellary, Bellary Chikungunya",Chikungunya,0.0,0.0,0.0,0.0
+Karnataka,"Bidar, Chamarajanagar, Chikkaballapura, Chitradurga, Dakshina Kannada",Chickenpox,0.0,0.0,0.0,0.0
+Jharkhand,"Barwadih, Dhurki, Mahuadanr, Saraikela",Typhoid,0.0,0.0,0.0,0.0
+Jharkhand,"East Singhbhum, Godda, Pakur, Sahebganj",Japanese Encephalitis,0.0,0.0,0.0,0.0
+Karnataka,"Akola, Alappuzha, Almel, Amravati, Arsikere",Diarrheal Disease,0.0,0.0,0.0,0.0
+Maharashtra,"Akola, Bhandara, Jail Chhatarpur, Odisha Nabarangpur, Papumpare",Chickenpox,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Ajaigarh, Ater, Barwani, Chhatarpur, Damoh",Other,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Bhadohi, Burhanpur, Chandrapur, Dhimarkheda, Dindori",Malaria,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Dolariya, Jabalpur Leptospirosis, Katni Scrub, Maihar, Murwara",Leptospirosis,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Betul, Dewas, Kathiwara, Ratlam",Food Poisoning,0.0,0.0,0.0,0.0
+Kerala,"Jhabua, Kasaragod, Kollam, Thrissur, Vijaypur",Typhoid,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Acute Madhya, Barghat, Burhanpur, Chhindwara, Dhaar",Fever,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Agar Malwa, Amarwara, Ashoknagar, Bajna, Barwani",Dengue,0.0,0.0,0.0,0.0
+Madhya Pradesh,"ALI, Dewas Diphtheria, GWL",Diphtheria,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Acute Madhya, Akot, Athner, Badwani, Bahoriband",Diarrheal Disease,0.0,0.0,0.0,0.0
+Maharashtra,"Akola Chikungunya, Aurangabad, Bathinda, Chalisgaon, Dharangaon",Measles,0.0,0.0,0.0,0.0
+Maharashtra,"Aurangabad Leptospirosis, Damoh Leptospirosis, Hospital, Hospital Alibag, Leptospirosis",Leptospirosis,0.0,0.0,0.0,0.0
+Maharashtra,"Assam, Assam Cachar, Assam Dhemaji, Assam Kokrajhar, Assam Lakhimpur",Japanese Encephalitis,0.0,0.0,0.0,0.0
+Maharashtra,"Achalpur, Ahmednagar, Akkalkot, Ambejogai, Amravati",Other,0.0,0.0,0.0,0.0
+Meghalaya,"Gunupur, Hardoi, Serchhip, South Garo, WKH",Dengue,0.0,0.0,0.0,0.0
+Maharashtra,"Ballarpur, Bhandara, East Garo, Lakhandur, Nandgaon",Scrub Typhus,0.0,0.0,0.0,0.0
+Manipur,"Imphal West, Lamphelpat, Lamsang, Patsoi, Phungyar",Dengue,0.0,0.0,0.0,0.0
+Meghalaya,"Angul, Bhadrak Rural, East Jaintia, Kodala, Ri Bhoi",Chickenpox,0.0,0.0,0.0,0.0
+Meghalaya,"EKH, Gyanpur, Laskein, North Garo, Thadlaskein",Measles,0.0,0.0,0.0,0.0
+Meghalaya,"Eastern West, Jaintia Hills, Kaniha, Loisinga, Patiala",Other,0.0,0.0,0.0,0.0
+Meghalaya,"Bargarh, East Khasi, Kharkutta, Koraput, Mayurbhanj",Rabies,0.0,0.0,0.0,0.0
+Meghalaya,"Baghmara, Hills Zikzak, North Garo",Typhoid,0.0,0.0,0.0,0.0
+Mizoram,"Aizawl, Angul, Serchhip",Diarrheal Disease,0.0,0.0,0.0,0.0
+Meghalaya,"Diarrhoeal, Disease Khliehriat, East Khasi, JTH, Khliehriat",Diarrheal Disease,0.0,0.0,0.0,0.0
+Meghalaya,"EKH, Mawkyrwat, Nagaland",Fever,0.0,0.0,0.0,0.0
+Meghalaya,"Bhoirymbong, Ri Bhoi, WKH",Hepatitis A,0.0,0.0,0.0,0.0
+Mizoram,"Aizawl, Cuttack, Kanpur, Lunglei, Tangi",Other,0.0,0.0,0.0,0.0
+Mizoram,"Ashoknagar, Kolasib, Nabarangpur",Measles,0.0,0.0,0.0,0.0
+Mizoram,"AIZ, Hnahthial, Mamit, Serchhip, Tlangnuam",Fever,0.0,0.0,0.0,0.0
+Nagaland,"Dausa, KIP, PER",Diarrheal Disease,0.0,0.0,0.0,0.0
+Nagaland,"Dimapur Sadar, Encephalitis, Khordha",Fever,0.0,0.0,0.0,0.0
+Maharashtra,"Ahmednagar Chikungunya, Akola, Akola Chikungunya, Beed Chikungunya, Bhokar",Chikungunya,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Gurh, Indore, Jabalpur, Jabalpur Scrub, Kaij",Scrub Typhus,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Ashta, Indore, Jiran",Typhoid,0.0,0.0,0.0,0.0
+Maharashtra,"Agra, Aheri, Ahmednagar, Akola, Amravati",Dengue,0.0,0.0,0.0,0.0
+Maharashtra,"Akola, Akot, Bhiwapur, Brahmapuri, Dhule",Cholera,0.0,0.0,0.0,0.0
+Maharashtra,"Aizwal West, Amravati, Bhandara Diarrhoeal, Dharashiv, Dhenkanal",Food Poisoning,0.0,0.0,0.0,0.0
+Maharashtra,"Ahmedanagar Diarrhoeal, Amravati, Amravati Diarrhoeal, Ardhapur, Balapur",Diarrheal Disease,0.0,0.0,0.0,0.0
+Maharashtra,"Aheri, Chandrapur, Hatkanangle, Kolhapur Cases, Panvel",Hepatitis A,0.0,0.0,0.0,0.0
+Kerala,"Kannur, Kasaragod Leptospirosis, Leptospirosis",Leptospirosis,0.0,0.0,0.0,0.0
+Madhya Pradesh,"Bhopal, Chandrapur, Chhatarpur, Datia, Guna",Chickenpox,0.0,0.0,0.0,0.0
+Kerala,"Aurangabad, Cutaneous Under, Gwalior, Kozhikode, Madhya Ashoknagar",Measles,0.0,0.0,0.0,0.0
+Odisha,"Badagada, Jagatsinghpur, Kandhamal, Kanjipani, Rayagada",Malaria,0.0,0.0,0.0,0.0
+Odisha,"Athagad, Barang, Baudh Sadar, Baunsuni, Biridi",Hepatitis A,0.0,0.0,0.0,0.0
+Odisha,"Angul, Balangir, Bargarh, Bhadrak, Cuttack",Food Poisoning,0.0,0.0,0.0,0.0
+Odisha,"Angul, Anugul, BHD, Balasore, Birbham",Fever,0.0,0.0,0.0,0.0
+Odisha,"Balasore, Bargarh, Debagarh, Nabarangpur, Nuapada",Dengue,0.0,0.0,0.0,0.0
+Odisha,"Angul, Astaranga, Athmallik, Attabira, BAR",Diarrheal Disease,0.0,0.0,0.0,0.0
+Odisha,"Angul, Banki, Digapahandi, Disease Jharbandha, Disease Reamal",Cholera,0.0,0.0,0.0,0.0
+Odisha,"Bolangir Chikungunya, Kasinagar, Koraput, Rayagada",Chikungunya,0.0,0.0,0.0,0.0
+Mizoram,"Kolasib, Phullen, Saitual",Typhoid,0.0,0.0,0.0,0.0
+Nagaland,"Dehradun, Koraput, MON, TNS",Measles,0.0,0.0,0.0,0.0
+Nagaland,"Mon, Mon Sadar, Noklak, Sakshi, Tamlu",Malaria,0.0,0.0,0.0,0.0
+Punjab,"Ludhiana, Moga",Mumps,0.0,0.0,0.0,0.0
+Punjab,"Amritsar, Jagraon, Pratapgarh, Pudukottai, Ropar",Hepatitis A,0.0,0.0,0.0,0.0
+Punjab,"Basirhat, Bathinda, Budalur, Jalandhar, Patiala",Measles,0.0,0.0,0.0,0.0
+Puducherry,"Faridkot, KAR, POD, Pondicherry, Puducherry Taluk",Cholera,0.0,0.0,0.0,0.0
+Odisha,"Balasore, Doraguda, Poisoning Lakhanpur, Sainkul",Mushroom Poisoning,0.0,0.0,0.0,0.0
+Rajasthan,"Ballia, Bhilwara, Bikaner, Gogunda, Mandla",Fever,0.0,0.0,0.0,0.0
+Rajasthan,"Dausa, Dholpur, Disease Chhipabarod, Thiruvarur, Udaipur",Diarrheal Disease,0.0,0.0,0.0,0.0
+Rajasthan,"Ariyalur, Baran, Dadra, Erode, Jaundice",Dengue,0.0,0.0,0.0,0.0
+Rajasthan,"Disease Chhipabarod, Khanpur, Tiruchirappalli",Cholera,0.0,0.0,0.0,0.0
+Punjab,"Adilabad, Kanyakumari, Ludhiana, SAS",Other,0.0,0.0,0.0,0.0
+Tamil Nadu,"Coimbatore South, DDG, Dadra, Gautam Budha, Jagtial",Cholera,0.0,0.0,0.0,0.0
+Rajasthan,"Garhbor, Pipalda, Sawar",Scrub Typhus,0.0,0.0,0.0,0.0
+Rajasthan,"Ajmer, Jaundice, Nawalgarh",Other,0.0,0.0,0.0,0.0
+Tamil Nadu,"Ariyalur, DDG, Fatehpur, Kallakurichi, Krishnagiri",Fever,0.0,0.0,0.0,0.0
+Tamil Nadu,"DDG, Madurai Diphtheria, Thanjavur Diphtheria, Thiruvallur Diphtheria",Diphtheria,0.0,0.0,0.0,0.0
+Tamil Nadu,"Alangulam, Ambedkar Ambedkar, Andimadam, Ariyalur, Bareilly",Dengue,0.0,0.0,0.0,0.0
+Puducherry,"Karaikal, PON",Dengue,0.0,0.0,0.0,0.0
+Punjab,"Amritsar, Collectors, Faridkot, Ferozepur, Jalandhar",Chickenpox,0.0,0.0,0.0,0.0
+Punjab,"Fatehpur, Jogulamba Gadwal, Kerala Kozhikode, NWS",Dengue,0.0,0.0,0.0,0.0
+Punjab,"Basirhat, Cuddalore, Disease Jalandhar, Disease Rajpura, Gurdaspur",Diarrheal Disease,0.0,0.0,0.0,0.0
+Punjab,"Auraiya, Kapurthala, Pauri Garhwal, SAS, Thanjavur",Fever,0.0,0.0,0.0,0.0
+Telangana,"Fatehpur, Jhansi, Peddapalli, Vikarabad, WPY",Dengue,0.0,0.0,0.0,0.0
+Tamil Nadu,"Kumuram Bheem, Thirupathur, Virudhunagar",Typhoid,0.0,0.0,0.0,0.0
+Tamil Nadu,"Chandauli, Chikungunya, Kamareddy",Leptospirosis,0.0,0.0,0.0,0.0
+Tamil Nadu,"Almora, Kumarghat, Mirzapur, Pratapgarh, Pudukkottai Leptospirosis",Measles,0.0,0.0,0.0,0.0
+Tamil Nadu,"Food Analysis, Hyderabad, Krishnagiri, Kumarapalayam, Mayiladuthurai",Food Poisoning,0.0,0.0,0.0,0.0
+Telangana,"ADL, Fatehpur, NKL",Other,0.0,0.0,0.0,0.0
+Telangana,"Adilabad, Ariyalur, Chandauli, Fatehpur, Ghazipur",Food Poisoning,0.0,0.0,0.0,0.0
+Telangana,"AFD, Adilabad, HYD, Hooghly, Hyderabad",Diarrheal Disease,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Aligarh, Bansi, Chandauli, Chitrakoot, DVR",Diarrheal Disease,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Chandauli, Dehradun, Disease Chakia, Gautam Budh, Lucknow",Cholera,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Bhatar, FAT, Farrukhabad, Fatehpur, Gauriganj",Chickenpox,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Ballia, Bareilly Diphtheria, Chamoli, Garautha, HRD",Diphtheria,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Haridwar, Jhansi, Kerala Malappuram, Lucknow, Maharajganj",Food Poisoning,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Akbarpur, Almora, Auraiya, Dudhi, Fatehpur",Fever,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Agra, Bhadohi, FAT, Farrukhabad, Fatehpur",Measles,0.0,0.0,0.0,0.0
+Telangana,"ADL, Bairhat, Dehradun, Pithoragarh",Fever,0.0,0.0,0.0,0.0
+Uttar Pradesh,"Dudhi, Farrukhabad, Fatehpur, Ghazipur, Illness Cases",Malaria,0.0,0.0,0.0,0.0
+Uttarakhand,"Amroha, Dehradun, HDW, Hooghly, Pauri Garhwal",Dengue,0.0,0.0,0.0,0.0
+Uttarakhand,"Nainital, Rudraprayag, UDH, Udham Singh, Unnao",Fever,0.0,0.0,0.0,0.0
+Uttarakhand,"Almora, Dehradun, Hooghly, Jamalpur, Nainital",Diarrheal Disease,0.0,0.0,0.0,0.0
+Uttarakhand,"Almora, CML, Fatehpur, Nainital, Pauri Garhwal",Measles,0.0,0.0,0.0,0.0
+Uttarakhand,"Almora, Diamond Harbour, Ghaziabad, Haridwar, Laksar",Other,0.0,0.0,0.0,0.0
+West Bengal,"Barabazar, Cuddalore, Jamalpur, Jhargram, Subarnapur",Chickenpox,0.0,0.0,0.0,0.0
+Uttarakhand,"DHD, Dehradun, GAR, Jhalda, PIT",Hepatitis A,0.0,0.0,0.0,0.0
+West Bengal,"BWN, Balarampur, Birbhum, Bolpur Sriniketan, Bundwan",Cholera,0.0,0.0,0.0,0.0
+West Bengal,"Howrah, JLP, Jalpaiguri, Tufanganj",Dengue,0.0,0.0,0.0,0.0
+West Bengal,"BRB, BWN, HWR, Kasaragod, Purulia",Fever,0.0,0.0,0.0,0.0
+West Bengal,"ALI, BRB, BWN, Balarampur, Bankura",Diarrheal Disease,0.0,0.0,0.0,0.0
+West Bengal,"Ausgram, HGL, Hooghly, MRS, Malda",Food Poisoning,0.0,0.0,0.0,0.0
+West Bengal,"Barrackpur, Binpur, Hooghly Cases, Howrah, Simlapal",Hepatitis A,0.0,0.0,0.0,0.0
+West Bengal,"Bagnan, Jalpaiguri, Khanakul, Mal, Purba Medinipur",Malaria,0.0,0.0,0.0,0.0
+West Bengal,"BWN, Uttar Dinajpur",Measles,0.0,0.0,0.0,0.0

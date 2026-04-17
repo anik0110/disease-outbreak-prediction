@@ -1,0 +1,27 @@
+{
+  "xgboost": {
+    "MAE": 0.2789,
+    "RMSE": 10.0342,
+    "MAPE": 15.367,
+    "R2": 0.8383,
+    "Accuracy_Pct": 83.83
+  },
+  "lstm": {
+    "MAE": 2.48,
+    "RMSE": 26.43,
+    "R2": -0.0089,
+    "Accuracy_Pct": 0
+  },
+  "data_stats": {
+    "total_events": 4876,
+    "total_timeseries": 78250,
+    "train_samples": 64812,
+    "test_samples": 11438,
+    "lstm_train_seq": 50925,
+    "lstm_test_seq": 10913,
+    "num_features": 19,
+    "states": 36,
+    "diseases": 31
+  },
+  "training_time": 221.8
+}
